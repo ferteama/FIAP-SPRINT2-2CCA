@@ -1,0 +1,98 @@
+{"_e":"root:init","_t":1781499135587,"format":"v0-jsonl","version":"56.1.15"}
+{"_e":"env:mode","_t":1781499135588,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781499135591,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781499135850,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781499136217,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781499143664,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1781499152756,"id":"1","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781499152756,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781499152759,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781499152859,"id":"1","progress":0.24077003202036956,"total":161,"current":79}
+{"_e":"metro:bundling:progress","_t":1781499152959,"id":"1","progress":0.6743166924183495,"total":274,"current":225}
+{"_e":"metro:bundling:progress","_t":1781499153063,"id":"1","progress":0.9943262525826447,"total":352,"current":351}
+{"_e":"metro:bundling:progress","_t":1781499153413,"id":"1","progress":0.999,"total":352,"current":352}
+{"_e":"metro:bundling:done","_t":1781499153469,"id":"1","total":352,"ms":712.6792}
+{"_e":"metro:client_log","_t":1781499153587,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781499153600,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781499162158,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"metro:client_log","_t":1781499176614,"level":"warn","data":["[expo-image-picker] `ImagePicker.MediaTypeOptions` have been deprecated. Use `ImagePicker.MediaType` or an array of `ImagePicker.MediaType` instead."]}
+{"_e":"root:init","_t":1781500115265,"format":"v0-jsonl","version":"56.1.15"}
+{"_e":"env:mode","_t":1781500115266,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781500115269,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781500115525,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781500115892,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781500123541,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1781500232295,"id":"1","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781500232296,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781500232297,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781500232823,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1781500232923,"id":"1","progress":0.507412272471383,"total":146,"current":104}
+{"_e":"metro:bundling:progress","_t":1781500233026,"id":"1","progress":0.9558553890306122,"total":224,"current":219}
+{"_e":"metro:bundling:progress","_t":1781500233552,"id":"1","progress":0.9646045918367346,"total":224,"current":220}
+{"_e":"metro:bundling:progress","_t":1781500233651,"id":"1","progress":0.9646045918367346,"total":304,"current":255}
+{"_e":"metro:bundling:done","_t":1781500233728,"id":"1","total":304,"ms":1432.7211}
+{"_e":"metro:client_log","_t":1781500233864,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781500233876,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781500247993,"level":"warn","data":["[expo-image-picker] `ImagePicker.MediaTypeOptions` have been deprecated. Use `ImagePicker.MediaType` or an array of `ImagePicker.MediaType` instead."]}
+{"_e":"metro:client_log","_t":1781500254224,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"root:init","_t":1781503921086,"format":"v0-jsonl","version":"56.1.15"}
+{"_e":"env:mode","_t":1781503921088,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781503921091,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781503921477,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781503922039,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781503931009,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1781503942200,"id":"1","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781503942200,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781503942207,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781503942309,"id":"1","progress":0.11371011357490535,"total":86,"current":29}
+{"_e":"metro:bundling:progress","_t":1781503942413,"id":"1","progress":0.2438652644413961,"total":162,"current":80}
+{"_e":"metro:bundling:progress","_t":1781503942514,"id":"1","progress":0.4347933868537976,"total":229,"current":151}
+{"_e":"metro:bundling:progress","_t":1781503942620,"id":"1","progress":0.46814404432132967,"total":247,"current":169}
+{"_e":"metro:bundling:progress","_t":1781503942725,"id":"1","progress":0.7466886814214085,"total":287,"current":248}
+{"_e":"metro:bundling:progress","_t":1781503942830,"id":"1","progress":0.8848277258758991,"total":337,"current":317}
+{"_e":"metro:bundling:done","_t":1781503942900,"id":"1","total":337,"ms":699.9159}
+{"_e":"metro:client_log","_t":1781503943048,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781503943064,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:bundling:started","_t":1781503961075,"id":"5","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781503961075,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781503961089,"id":"5","total":1,"ms":13.6212}
+{"_e":"metro:client_log","_t":1781503961214,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781503961220,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:bundling:started","_t":1781503964456,"id":"9","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781503964456,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781503964471,"id":"9","total":1,"ms":14.9451}
+{"_e":"metro:client_log","_t":1781503964590,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781503964599,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:bundling:started","_t":1781503973295,"id":"d","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781503973295,"id":"d","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781503973308,"id":"d","total":1,"ms":13.0567}
+{"_e":"metro:client_log","_t":1781503973420,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781503973425,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781503974927,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"metro:bundling:started","_t":1781503991008,"id":"i","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781503991008,"id":"i","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781503991021,"id":"i","total":1,"ms":13.5014}
+{"_e":"metro:client_log","_t":1781503991135,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781503991140,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:bundling:started","_t":1781503994999,"id":"m","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781503994999,"id":"m","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1781503995013,"id":"m","total":1,"ms":14.1656}
+{"_e":"metro:client_log","_t":1781503995127,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781503995131,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781503996635,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"root:init","_t":1781504370333,"format":"v0-jsonl","version":"56.1.15"}
+{"_e":"env:mode","_t":1781504370334,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781504370337,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781504370609,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781504370986,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781504379611,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1781504390334,"id":"1","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1781504390334,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781504390337,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781504390437,"id":"1","progress":0.34249096074380164,"total":176,"current":103}
+{"_e":"metro:bundling:progress","_t":1781504390542,"id":"1","progress":0.9431936150952173,"total":347,"current":337}
+{"_e":"metro:bundling:done","_t":1781504390576,"id":"1","total":347,"ms":241.8545}
+{"_e":"metro:client_log","_t":1781504390701,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1781504390712,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781504396142,"level":"warn","data":["props.pointerEvents is deprecated. Use style.pointerEvents"]}
+{"_e":"metro:client_log","_t":1781504410779,"level":"warn","data":["[expo-image-picker] `ImagePicker.MediaTypeOptions` have been deprecated. Use `ImagePicker.MediaType` or an array of `ImagePicker.MediaType` instead."]}
