@@ -16,8 +16,6 @@
 | Bruno Soares de Santanna | RM562235 |
 | Enzo Yokokura Araujo | RM564177 |
 
-> ⚠️ Substitua os dados acima com seus nomes e RMs antes de entregar.
-
 ---
 
 ## 📱 O que o app faz
